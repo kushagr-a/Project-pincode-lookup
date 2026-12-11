@@ -1,0 +1,2 @@
+for running the code is command := "uvicorn main:app --reload "
+for downloading the all requirments run this command :=  pip install -r requirments.txt                                                                                                       
